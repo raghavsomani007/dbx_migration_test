@@ -1,0 +1,476 @@
+name: dbx_9_4
+description: ''
+version: 0.0.1
+author: somani.raghav@prophecy.io
+language: sql
+buildSystem: ''
+buildSystemDetails: null
+pipelines: {}
+datasets: {}
+templates: {}
+jobs: {}
+gemContainer:
+  languageVersion: ''
+  gemLibsVersion: ''
+  gems: {}
+  dependencies: null
+functions:
+  author: null
+  createdAt: '2026-04-09 06:57:38'
+  udfs: {}
+  udafs: {}
+  expressions: {}
+  airflowFunctions: {}
+  businessRules: {}
+subgraphs: {}
+sqlModels: {}
+sqlSnapshots: {}
+sqlTests: {}
+sqlMacros:
+  .prophecy/metadata/sqlmacros/generate_schema_name:
+    name: generate_schema_name
+    macroType: expression
+    description: null
+    author: somani.raghav@prophecy.io
+    files:
+    - macros/generate_schema_name.sql
+    - .prophecy/ide/macros/generate_schema_name.json
+    createdAt: '2026-04-09 06:58:03'
+  .prophecy/metadata/sqlmacros/prophecy_tmp_source:
+    name: prophecy_tmp_source
+    macroType: expression
+    description: null
+    author: somani.raghav@prophecy.io
+    files:
+    - macros/prophecy_tmp_source.sql
+    - .prophecy/ide/macros/prophecy_tmp_source.json
+    createdAt: '2026-04-09 12:10:51'
+sqlSeeds:
+  .prophecy/metadata/sqlseeds/s1:
+    name: s1
+    schema:
+      entityType: ''
+      providerType: Databricks
+      fields:
+      - name: idf_pers_ods
+        dataType:
+          type: Bigint
+      - name: saldo_final_activo_pesos
+        dataType:
+          type: Decimal(15, 4)
+      - name: saldo_final_pasivo_pesos
+        dataType:
+          type: Decimal(14, 4)
+      - name: saldo_medio_activo_pesos
+        dataType:
+          type: Decimal(15, 4)
+      - name: saldo_medio_pasivo_pesos
+        dataType:
+          type: Decimal(14, 4)
+      - name: resultado_contable
+        dataType:
+          type: Decimal(14, 4)
+      - name: large_num
+        dataType:
+          type: Float
+    description: null
+    author: somani.raghav@prophecy.io
+    files:
+    - seeds/s1.csv
+    createdAt: '2026-04-20 20:48:09'
+sqlSources:
+  .prophecy/metadata/sqlsources/raghav_default:
+    name: raghav_default
+    description: null
+    author: somani.raghav@prophecy.io
+    files:
+    - prophecy-sources/sources.yml
+    createdAt: '2026-04-21 05:04:19'
+    tables:
+    - name: m1
+      schema:
+        entityType: ''
+        providerType: databricks
+        fields:
+        - name: idf_pers_ods
+          dataType:
+            type: Integer
+        - name: saldo_final_activo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_final_pasivo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_medio_activo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_medio_pasivo_pesos
+          dataType:
+            type: Decimal
+        - name: resultado_contable
+          dataType:
+            type: Decimal
+        - name: large_num
+          dataType:
+            type: Decimal
+      description: ''
+      author: somani.raghav@prophecy.io
+      createdAt: '2026-04-21 05:04:19'
+      tableType: table
+    - name: s1
+      schema:
+        entityType: ''
+        providerType: databricks
+        fields:
+        - name: idf_pers_ods
+          dataType:
+            type: Integer
+        - name: saldo_final_activo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_final_pasivo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_medio_activo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_medio_pasivo_pesos
+          dataType:
+            type: Decimal
+        - name: resultado_contable
+          dataType:
+            type: Decimal
+        - name: large_num
+          dataType:
+            type: Decimal
+      description: ''
+      author: somani.raghav@prophecy.io
+      createdAt: '2026-04-21 06:00:29'
+      tableType: table
+    - name: s2
+      schema:
+        entityType: ''
+        providerType: databricks
+        fields:
+        - name: idf_pers_ods
+          dataType:
+            type: Integer
+        - name: saldo_final_activo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_final_pasivo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_medio_activo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_medio_pasivo_pesos
+          dataType:
+            type: Decimal
+        - name: resultado_contable
+          dataType:
+            type: Decimal
+        - name: large_num
+          dataType:
+            type: Decimal
+        - name: foo
+          dataType:
+            type: String
+      description: ''
+      author: somani.raghav@prophecy.io
+      createdAt: '2026-04-21 06:10:22'
+      tableType: table
+    - name: table_with_space
+      schema:
+        entityType: ''
+        providerType: databricks
+        fields:
+        - name: idf_pers_ods
+          dataType:
+            type: Integer
+        - name: saldo_final_activo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_final_pasivo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_medio_activo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_medio_pasivo_pesos
+          dataType:
+            type: Decimal
+        - name: resultado_contable
+          dataType:
+            type: Decimal
+        - name: large_num
+          dataType:
+            type: Decimal
+      description: ''
+      author: somani.raghav@prophecy.io
+      createdAt: '2026-04-21 06:14:51'
+      tableType: table
+    - name: n1
+      schema:
+        entityType: ''
+        providerType: databricks
+        fields:
+        - name: idf_pers_ods
+          dataType:
+            type: Integer
+        - name: saldo_final_activo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_final_pasivo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_medio_activo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_medio_pasivo_pesos
+          dataType:
+            type: Decimal
+        - name: resultado_contable
+          dataType:
+            type: Decimal
+        - name: large_num
+          dataType:
+            type: Decimal
+      description: ''
+      author: somani.raghav@prophecy.io
+      createdAt: '2026-04-21 06:33:25'
+      tableType: table
+    - name: n2
+      schema:
+        entityType: ''
+        providerType: databricks
+        fields:
+        - name: idf_pers_ods
+          dataType:
+            type: Integer
+        - name: saldo_final_activo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_final_pasivo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_medio_activo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_medio_pasivo_pesos
+          dataType:
+            type: Decimal
+        - name: resultado_contable
+          dataType:
+            type: Decimal
+        - name: large_num
+          dataType:
+            type: Decimal
+      description: ''
+      author: somani.raghav@prophecy.io
+      createdAt: '2026-04-21 06:44:33'
+      tableType: table
+    - name: n3
+      schema:
+        entityType: ''
+        providerType: databricks
+        fields:
+        - name: idf_pers_ods
+          dataType:
+            type: Integer
+        - name: saldo_final_activo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_final_pasivo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_medio_activo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_medio_pasivo_pesos
+          dataType:
+            type: Decimal
+        - name: resultado_contable
+          dataType:
+            type: Decimal
+        - name: large_num
+          dataType:
+            type: Decimal
+      description: ''
+      author: somani.raghav@prophecy.io
+      createdAt: '2026-04-21 07:01:40'
+      tableType: table
+    - name: n4
+      schema:
+        entityType: ''
+        providerType: databricks
+        fields:
+        - name: idf_pers_ods
+          dataType:
+            type: Integer
+        - name: saldo_final_activo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_final_pasivo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_medio_activo_pesos
+          dataType:
+            type: Decimal
+        - name: saldo_medio_pasivo_pesos
+          dataType:
+            type: Decimal
+        - name: resultado_contable
+          dataType:
+            type: Decimal
+        - name: large_num
+          dataType:
+            type: Decimal
+      description: ''
+      author: somani.raghav@prophecy.io
+      createdAt: '2026-04-21 07:16:10'
+      tableType: table
+    - name: n5
+      schema:
+        entityType: ''
+        providerType: databricks
+        fields:
+        - name: idf_pers_ods
+          dataType:
+            type: Bigint
+        - name: saldo_final_activo_pesos
+          dataType:
+            type: Decimal(15, 4)
+        - name: saldo_final_pasivo_pesos
+          dataType:
+            type: Decimal(14, 4)
+        - name: saldo_medio_activo_pesos
+          dataType:
+            type: Decimal(15, 4)
+        - name: saldo_medio_pasivo_pesos
+          dataType:
+            type: Decimal(14, 4)
+        - name: resultado_contable
+          dataType:
+            type: Decimal(14, 4)
+        - name: large_num
+          dataType:
+            type: Float
+      description: ''
+      author: somani.raghav@prophecy.io
+      createdAt: '2026-04-21 07:39:36'
+      tableType: table
+    - name: n6
+      schema:
+        entityType: ''
+        providerType: databricks
+        fields:
+        - name: idf_pers_ods
+          dataType:
+            type: Bigint
+        - name: saldo_final_activo_pesos
+          dataType:
+            type: Decimal(15, 4)
+        - name: saldo_final_pasivo_pesos
+          dataType:
+            type: Decimal(14, 4)
+        - name: saldo_medio_activo_pesos
+          dataType:
+            type: Decimal(15, 4)
+        - name: saldo_medio_pasivo_pesos
+          dataType:
+            type: Decimal(14, 4)
+        - name: resultado_contable
+          dataType:
+            type: Decimal(14, 4)
+        - name: large_num
+          dataType:
+            type: Float
+      description: ''
+      author: somani.raghav@prophecy.io
+      createdAt: '2026-04-21 07:56:08'
+      tableType: table
+    - name: n7
+      schema:
+        entityType: ''
+        providerType: databricks
+        fields:
+        - name: idf_pers_ods
+          dataType:
+            type: Bigint
+        - name: saldo_final_activo_pesos
+          dataType:
+            type: Decimal(15, 4)
+        - name: saldo_final_pasivo_pesos
+          dataType:
+            type: Decimal(14, 4)
+        - name: saldo_medio_activo_pesos
+          dataType:
+            type: Decimal(15, 4)
+        - name: saldo_medio_pasivo_pesos
+          dataType:
+            type: Decimal(14, 4)
+        - name: resultado_contable
+          dataType:
+            type: Decimal(14, 4)
+        - name: large_num
+          dataType:
+            type: Float
+      description: ''
+      author: somani.raghav@prophecy.io
+      createdAt: '2026-04-21 08:36:49'
+      tableType: table
+sqlUnreferencedSources: {}
+sqlPipeline:
+  name: sqlPipeline
+  description: null
+  author: somani.raghav@prophecy.io
+  createdAt: '2026-04-09 06:57:38'
+dependencies: []
+projectDependencies:
+  '44':
+    projectUID: 44
+    projectName: prophecy_basics
+    repositoryPath: gitUri=https://github.com/prophecy-io/prophecy-basics&subPath=
+    version: 1.0.11.dev3
+    isDefault: true
+    author: null
+    createdAt: '2026-04-09 06:57:35'
+flags:
+  shouldAddDefaultDependenciesIfAbsent: true
+pipelineConfigurations: {}
+projectConfigurations: {}
+sqlOrchestratorPipelines:
+  .prophecy/metadata/sqlorchestratorpipeline/p1:
+    name: p1
+    schema: null
+    description: null
+    author: somani.raghav@prophecy.io
+    files:
+    - .prophecy/ide/pipelines/p1.json
+    - models/p1/schema.yml
+    - pipelines/p1.py
+    - models/p1/p1__DataCleansing_1.sql
+    - models/p1/p1__CountRecords_1.sql
+    createdAt: '2026-04-09 12:10:51'
+  .prophecy/metadata/sqlorchestratorpipeline/p2:
+    name: p2
+    schema: null
+    description: null
+    author: somani.raghav@prophecy.io
+    files:
+    - pipelines/p2.py
+    - .prophecy/ide/pipelines/p2.json
+    - models/p2/schema.yml
+    - models/p2/p2__DataCleansing_1.sql
+    createdAt: '2026-04-21 07:38:05'
+sqlBusinessApps:
+  .prophecy/metadata/sqlbusinessapp/p1_analysis:
+    name: p1_analysis
+    schema: null
+    description: null
+    author: somani.raghav@prophecy.io
+    files:
+    - apps/p1_analysis.json
+    createdAt: '2026-04-09 12:10:55'
+    sqlOrchestrationPipelineName: p1

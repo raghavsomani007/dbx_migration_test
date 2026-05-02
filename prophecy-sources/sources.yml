@@ -1,0 +1,285 @@
+---
+version: 2
+sources:
+- name: "raghav_default"
+  database: "raghav"
+  schema: "default"
+  tables:
+  - name: "m1"
+    description: ""
+    columns:
+    - name: "idf_pers_ods"
+      dataType:
+        type: "Integer"
+    - name: "saldo_final_activo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_final_pasivo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_medio_activo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_medio_pasivo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "resultado_contable"
+      dataType:
+        type: "Decimal"
+    - name: "large_num"
+      dataType:
+        type: "Decimal"
+    type: "table"
+  - name: "s1"
+    description: ""
+    columns:
+    - name: "idf_pers_ods"
+      dataType:
+        type: "Integer"
+    - name: "saldo_final_activo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_final_pasivo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_medio_activo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_medio_pasivo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "resultado_contable"
+      dataType:
+        type: "Decimal"
+    - name: "large_num"
+      dataType:
+        type: "Decimal"
+    type: "table"
+  - name: "s2"
+    description: ""
+    columns:
+    - name: "idf_pers_ods"
+      dataType:
+        type: "Integer"
+    - name: "saldo_final_activo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_final_pasivo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_medio_activo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_medio_pasivo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "resultado_contable"
+      dataType:
+        type: "Decimal"
+    - name: "large_num"
+      dataType:
+        type: "Decimal"
+    - name: "foo"
+      dataType:
+        type: "String"
+    type: "table"
+  - name: "table_with_space"
+    description: ""
+    columns:
+    - name: "idf_pers_ods"
+      dataType:
+        type: "Integer"
+    - name: "saldo_final_activo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_final_pasivo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_medio_activo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_medio_pasivo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "resultado_contable"
+      dataType:
+        type: "Decimal"
+    - name: "large_num"
+      dataType:
+        type: "Decimal"
+    type: "table"
+  - name: "n1"
+    description: ""
+    columns:
+    - name: "idf_pers_ods"
+      dataType:
+        type: "Integer"
+    - name: "saldo_final_activo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_final_pasivo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_medio_activo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_medio_pasivo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "resultado_contable"
+      dataType:
+        type: "Decimal"
+    - name: "large_num"
+      dataType:
+        type: "Decimal"
+    type: "table"
+  - name: "n2"
+    description: ""
+    columns:
+    - name: "idf_pers_ods"
+      dataType:
+        type: "Integer"
+    - name: "saldo_final_activo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_final_pasivo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_medio_activo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_medio_pasivo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "resultado_contable"
+      dataType:
+        type: "Decimal"
+    - name: "large_num"
+      dataType:
+        type: "Decimal"
+    type: "table"
+  - name: "n3"
+    description: ""
+    columns:
+    - name: "idf_pers_ods"
+      dataType:
+        type: "Integer"
+    - name: "saldo_final_activo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_final_pasivo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_medio_activo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_medio_pasivo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "resultado_contable"
+      dataType:
+        type: "Decimal"
+    - name: "large_num"
+      dataType:
+        type: "Decimal"
+    type: "table"
+  - name: "n4"
+    description: ""
+    columns:
+    - name: "idf_pers_ods"
+      dataType:
+        type: "Integer"
+    - name: "saldo_final_activo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_final_pasivo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_medio_activo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "saldo_medio_pasivo_pesos"
+      dataType:
+        type: "Decimal"
+    - name: "resultado_contable"
+      dataType:
+        type: "Decimal"
+    - name: "large_num"
+      dataType:
+        type: "Decimal"
+    type: "table"
+  - name: "n5"
+    description: ""
+    columns:
+    - name: "idf_pers_ods"
+      dataType:
+        type: "Bigint"
+    - name: "saldo_final_activo_pesos"
+      dataType:
+        type: "Decimal(15, 4)"
+    - name: "saldo_final_pasivo_pesos"
+      dataType:
+        type: "Decimal(14, 4)"
+    - name: "saldo_medio_activo_pesos"
+      dataType:
+        type: "Decimal(15, 4)"
+    - name: "saldo_medio_pasivo_pesos"
+      dataType:
+        type: "Decimal(14, 4)"
+    - name: "resultado_contable"
+      dataType:
+        type: "Decimal(14, 4)"
+    - name: "large_num"
+      dataType:
+        type: "Float"
+    type: "table"
+  - name: "n6"
+    description: ""
+    columns:
+    - name: "idf_pers_ods"
+      dataType:
+        type: "Bigint"
+    - name: "saldo_final_activo_pesos"
+      dataType:
+        type: "Decimal(15, 4)"
+    - name: "saldo_final_pasivo_pesos"
+      dataType:
+        type: "Decimal(14, 4)"
+    - name: "saldo_medio_activo_pesos"
+      dataType:
+        type: "Decimal(15, 4)"
+    - name: "saldo_medio_pasivo_pesos"
+      dataType:
+        type: "Decimal(14, 4)"
+    - name: "resultado_contable"
+      dataType:
+        type: "Decimal(14, 4)"
+    - name: "large_num"
+      dataType:
+        type: "Float"
+    type: "table"
+  - name: "n7"
+    description: ""
+    columns:
+    - name: "idf_pers_ods"
+      dataType:
+        type: "Bigint"
+    - name: "saldo_final_activo_pesos"
+      dataType:
+        type: "Decimal(15, 4)"
+    - name: "saldo_final_pasivo_pesos"
+      dataType:
+        type: "Decimal(14, 4)"
+    - name: "saldo_medio_activo_pesos"
+      dataType:
+        type: "Decimal(15, 4)"
+    - name: "saldo_medio_pasivo_pesos"
+      dataType:
+        type: "Decimal(14, 4)"
+    - name: "resultado_contable"
+      dataType:
+        type: "Decimal(14, 4)"
+    - name: "large_num"
+      dataType:
+        type: "Float"
+    type: "table"
